@@ -1,0 +1,6 @@
+DirectoryIndex index.php index.html
+FallbackResource /public/index.php
+<Limit GET POST PUT DELETE>
+order deny,allow
+allow from all
+</Limit>
